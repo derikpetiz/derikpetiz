@@ -18,6 +18,8 @@ Cientista de Dados & IA especializado em churn e retenção B2B.
 
 ## 🚀 Featured projects
 
+![Beta Bank demo](https://opengraph.githubassets.com/1/derikpetiz/Analise_de_Evasao_Beta_Bank)
+
 | Project | What it does | Headline result |
 |---|---|---|
 | **[Bank churn prediction](https://github.com/derikpetiz/Analise_de_Evasao_Beta_Bank)** | Random Forest flagging customers before they leave · [Live demo](https://nabi8qbzktxrn4ziyxpzax.streamlit.app/) | 67% recall, 0.86 AUC-ROC, F1 0.63 on 2,000 test customers |
