@@ -24,7 +24,7 @@ Cientista de Dados & IA especializado em churn e retenção B2B.
 | **[LGPD data masking with linear algebra](https://github.com/derikpetiz/Foco_Tecnico_Algebra_Linear)** | Privacy-preserving transformation | Model precision kept at 100% of the original |
 | **[Oil region optimization](https://github.com/derikpetiz/OilyGiant_Location_Optimization)** | Linear Regression + 1,000 bootstrap resamples | US$4.54M expected profit, 2.30% risk of loss on a US$100M budget |
 | **[Megaline telecom plan recommendation](https://github.com/derikpetiz/Analise_de_Planos_Megaline)** | Random Forest recommending the right telecom plan | 80.87% accuracy, 11.51 points above baseline |
-| **[Zuber Chicago taxi analysis](https://github.com/derikpetiz/Zuber-Chicago)** | Hypothesis testing on Loop-to-O'Hare trips | Rain adds 6–8 minutes; t-test on 1,068 trips (p = 1.7e-12) |
+| **[Zuber Chicago taxi analysis](https://github.com/derikpetiz/Zuber-Chicago)** | Hypothesis testing on Loop-to-O'Hare trips | Rain adds 6–8 minutes; t-test on 1,068 trips (p < 0.05) |
 | **[Vehicle sales dashboard](https://github.com/derikpetiz/vehicles_env)** | Interactive Streamlit dashboard for exploratory analysis of vehicle sale ads (price, mileage, condition, manufacturer) | Live interactive exploration |
 
 ## ✅ Quality & reproducibility
@@ -36,6 +36,8 @@ Featured analysis repositories ship with pinned dependencies (`requirements.txt`
 [![OilyGiant CI](https://github.com/derikpetiz/OilyGiant_Location_Optimization/actions/workflows/ci.yml/badge.svg)](https://github.com/derikpetiz/OilyGiant_Location_Optimization/actions/workflows/ci.yml)
 [![Megaline CI](https://github.com/derikpetiz/Analise_de_Planos_Megaline/actions/workflows/ci.yml/badge.svg)](https://github.com/derikpetiz/Analise_de_Planos_Megaline/actions/workflows/ci.yml)
 [![Zuber CI](https://github.com/derikpetiz/Zuber-Chicago/actions/workflows/ci.yml/badge.svg)](https://github.com/derikpetiz/Zuber-Chicago/actions/workflows/ci.yml)
+
+[![Vehicles CI](https://github.com/derikpetiz/vehicles_env/actions/workflows/ci.yml/badge.svg)](https://github.com/derikpetiz/vehicles_env/actions/workflows/ci.yml)
 
 ## 🧰 Stack
 
