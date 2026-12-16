@@ -7,6 +7,7 @@
 Cientista de Dados & IA especializado em churn e retenção B2B.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-derikpetiz-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/derikpetiz)
+[![Profile-PDF](https://img.shields.io/badge/Profile-PDF-red?style=flat-square)](Profile.pdf)
 ![Fortaleza, Brazil](https://img.shields.io/badge/Fortaleza%2C_Brazil-UTC--3%20%C2%B7%20Remote-2ea44f?style=flat-square)
 
 </div>
@@ -56,3 +57,5 @@ Python · SQL · Machine Learning (scikit-learn) · Pandas · Streamlit · Power
 
 - 💼 LinkedIn: https://www.linkedin.com/in/derikpetiz
 - 📍 Fortaleza, Brazil (UTC-3) · Remote
+
+- Profile (PDF): [Profile.pdf](Profile.pdf)
